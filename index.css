@@ -1,0 +1,102 @@
+body{
+    background: #E2F1E7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    color: #374749;
+}
+.signupform{
+    background-color: #FFFFFF;
+    padding: 33px;
+    border-radius: 10px;
+}
+.ContactP{
+    font-size: 30px;
+    font-weight: bold;
+    color: #374749;
+}
+.inputnames{
+    display: flex;
+    gap:100px;
+    padding-bottom:20px;
+}
+.firstinput{
+    width: 140%;
+}
+.firstinput::placeholder {
+    padding: 10px;
+}
+.emailinput{
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+}
+.inputEmail{
+    padding-bottom: 20px;
+}
+.emailinput::placeholder {
+    padding: 10px;
+}
+.queryInput{
+    display: flex;
+    gap: 25px;
+    padding-bottom: 25px;
+}
+.generalEnquiry{
+    border: 1px rgba(10, 10, 10, 0.397) solid;
+    border-radius: 10px;
+    padding: 11px;
+    width: 220px;
+}
+.supportinput{
+    border: 1px rgba(10, 10, 10, 0.397) solid;
+    border-radius: 10px;
+    padding: 11px;
+    width: 220px;
+}
+.inputMessage{
+    display: block;
+    padding-bottom: 25px;
+}
+.inputconsent{
+    padding-bottom: 20px;
+}
+.greenBtn{
+    background-color: green;
+    color: #FFFFFF;
+    /* padding: 5px; */
+    border: none;
+    width: 600px;
+    height: 50px;
+    border-radius: 10px;
+}
+.disappearform{
+    display: none;
+}
+.thanksdiv{
+    display: none;
+    background-color: #FFFFFF;
+    padding: 30px;
+    height: 240px;
+}
+.thanksdivappear{
+    display: block;
+}
+.checked{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.checkimg{
+    width: 100px;
+}
+.greenBtn2{
+    background-color: green;
+        color: #FFFFFF;
+        /* padding: 5px; */
+        border: none;
+        width: 300px;
+        height: 50px;
+        border-radius: 10px;
+}
